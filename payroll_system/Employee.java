@@ -64,4 +64,6 @@ public class Employee{
         System.out.println("NRC: " + getNrc());
         System.out.println("Gross Salary: ZMW " + getGrossSalary());
     }
+
+    
 }
